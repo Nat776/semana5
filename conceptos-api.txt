@@ -1,0 +1,27 @@
+Ruta POST /reporte - Explicación
+
+¿Qué hace esta ruta?
+La ruta POST /reporte recibe datos enviados por el cliente (en formato JSON dentro del cuerpo de la solicitud). 
+Extrae el valor del campo "mensaje" del objeto JSON recibido y responde con un objeto JSON que contiene:
+- Un estado confirmando que el reporte fue recibido
+- El mismo mensaje que fue enviado
+
+Código:
+app.post('/reporte', (req, res) => {
+  const mensaje = req.body.mensaje;  // Captura el mensaje del cuerpo de la solicitud
+  res.json({
+    estado: "Reporte recibido",
+    mensaje: mensaje
+  });
+});
+
+¿Para qué podría servir en una aplicación comunitaria?
+Esta ruta POST podría utilizarse para:
+1. Recibir reportes de incidentes o problemas reportados por usuarios de la comunidad
+2. Registrar quejas o denuncias sobre comportamientos inapropiados
+3. Recopilar información sobre emergencias o situaciones que necesitan atención
+4. Crear un sistema de alertas donde los miembros de la comunidad puedan notificar sobre eventos importantes
+5. Almacenar datos en una base de datos para luego analizarlos y tomar acciones correctivas
+
+En una aplicación comunitaria, esto permitiría que los usuarios compartan información de manera estructurada 
+y que el servidor la procese de forma organizada, mejorando la comunicación y coordinación entre miembros.

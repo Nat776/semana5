@@ -1,0 +1,17 @@
+Pruebas de las rutas del servidor:
+
+1. http://localhost:3000
+   - Esta ruta es la raíz del servidor (ruta principal)
+   - Responde con el mensaje: "Servidor activo"
+   - Indica que el servidor está funcionando correctamente
+
+2. http://localhost:3000/saludo
+   - Esta ruta está definida específicamente para mostrar un saludo
+   - Responde con el mensaje: "Hola comunidad"
+   - Es una ruta GET que no requiere parámetros
+
+3. http://localhost:3000/mensaje/juan
+   - Esta ruta recibe un parámetro dinámico llamado "nombre" (en este caso "juan")
+   - Responde con el mensaje: "Hola juan"
+   - El servidor captura el parámetro de la URL y lo utiliza en la respuesta
+   - Si cambiaras "juan" por otro nombre, el servidor respondería con ese nombre
